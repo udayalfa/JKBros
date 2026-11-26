@@ -8,11 +8,11 @@ export default function Admin() {
   
   return (
     <>
+      {isAuthenticated && user?.role == "admin" ? (
         <TrophyAdminPanel />
-      {/* {isAuthenticated && user?.role == "admin" ? (
       ) : (
         <AdminLogin setIsAuthenticated={setIsAuthenticated} setUser={setUser} />
-      )} */}
+      )}
     </>
   );
 }

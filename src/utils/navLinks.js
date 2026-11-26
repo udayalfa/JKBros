@@ -5,5 +5,4 @@ export const links = [
   { name: "Build Your Own", path: "/build-your-own" },
   { name: "Contact Us", path: "/contact" },
   { name: "About Us", path: "/about" },
-  { name: "Admin", path: "/admin" },
 ];

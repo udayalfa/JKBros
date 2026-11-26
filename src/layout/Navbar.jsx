@@ -16,27 +16,98 @@ const Navbar = () => {
         h-24
         items-end justify-between
         px-8 lg:px-12
-        bg-white/90 backdrop-blur
+        bg-white/90 backdrop-blur py-4
         border-b border-gray-200
         whitespace-nowrap
       "
     >
       {/* LOGO */}
+
       <div
         onClick={() => navigate("/")}
         className="
-          cursor-pointer
-          flex items-center gap-3
-          select-none
-        "
+    cursor-pointer flex items-center gap-3
+    select-none group
+  "
       >
-        <GiTrophy className="w-9 h-9 text-yellow-600" />
-        <h1 className="text-3xl font-serif tracking-[0.25em] text-gray-900">
-          JAGDISH
-          <span className="block text-sm tracking-widest text-gray-600 text-center">
-            INDUSTRIES
-          </span>
-        </h1>
+        {/* Premium Trophy Shield */}
+
+        {/* Brand Typography */}
+
+        <div
+          onClick={() => navigate("/")}
+          className="
+    cursor-pointer flex items-center gap-3
+    select-none group
+  "
+        >
+          {/* Premium Trophy Shield */}
+          <div
+            className="
+    relative w-14 h-14 shrink-0
+    flex items-center justify-center
+    bg-gradient-to-br from-[#29251b] via-[#171717] to-black
+    border-2 border-[#C9A44C]
+    rounded-t-xl rounded-b-[45%]
+    shadow-[0_3px_12px_rgba(201,164,76,0.25)]
+    group-hover:shadow-[0_0_22px_rgba(201,164,76,0.5)]
+    group-hover:scale-105
+    transition-all duration-300
+  "
+          >
+            <div
+              className="
+      absolute inset-[4px]
+      border border-yellow-600/50
+      rounded-t-lg rounded-b-[45%]
+    "
+            />
+
+            <GiTrophy
+              className="
+      relative z-10 w-8 h-8
+      text-[#E8C56B]
+      drop-shadow-[0_0_5px_rgba(232,197,107,0.5)]
+      group-hover:scale-110
+      transition-transform duration-300
+    "
+            />
+
+            <span
+              className="
+      absolute bottom-1
+      w-2 h-[2px] bg-yellow-500
+      rounded-full
+    "
+            />
+          </div>
+
+          {/* Centered Brand Typography */}
+          <div className="flex flex-col justify-center items-center">
+            <h1
+              className="
+      text-[26px] font-serif font-bold
+      tracking-[0.16em]
+      text-gray-900 leading-none
+    "
+            >
+              JK <span className="text-[#B68A32]">&</span> CO
+            </h1>
+
+            <div className="flex items-center justify-center gap-2 mt-2">
+              <span className="h-px w-5 bg-[#B68A32]" />
+              <span
+                className="
+        text-[9px] tracking-[0.3em]
+        text-gray-500 uppercase whitespace-nowrap
+      "
+              >
+                Awards & Recognition
+              </span>
+              <span className="h-px w-5 bg-[#B68A32]" />
+            </div>
+          </div>
+        </div>
       </div>
 
       {/* RIGHT LINKS */}

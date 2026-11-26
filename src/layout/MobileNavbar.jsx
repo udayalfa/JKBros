@@ -24,14 +24,72 @@ const MobileNavbar = () => {
         </button>
 
         {/* Text Logo */}
+
         <div
           onClick={() => navigate("/")}
-          className="flex items-center gap-2 cursor-pointer select-none"
+          className="
+    flex items-center gap-2
+    cursor-pointer select-none group
+  "
         >
-          <GiTrophy className="w-6 h-6 text-yellow-600" />
-          <span className="text-lg font-semibold tracking-[0.3em] text-gray-900">
-            JAGDISH
-          </span>
+          {/* Compact Trophy Shield */}
+          <div
+            className="
+    relative w-9 h-9 shrink-0
+    flex items-center justify-center
+    bg-gradient-to-br from-[#29251b] via-[#171717] to-black
+    border border-[#C9A44C]
+    rounded-t-lg rounded-b-[45%]
+    shadow-[0_2px_8px_rgba(201,164,76,0.25)]
+    group-hover:shadow-[0_0_14px_rgba(201,164,76,0.5)]
+    group-hover:scale-105
+    transition-all duration-300
+  "
+          >
+            <div
+              className="
+      absolute inset-[3px]
+      border border-yellow-600/50
+      rounded-t-md rounded-b-[45%]
+    "
+            />
+
+            <GiTrophy
+              className="
+      relative z-10 w-5 h-5
+      text-[#E8C56B]
+      drop-shadow-[0_0_3px_rgba(232,197,107,0.5)]
+      group-hover:scale-110
+      transition-transform duration-300
+    "
+            />
+          </div>
+
+          {/* Mobile Brand Typography */}
+          <div className="flex flex-col justify-center items-center">
+            <span
+              className="
+      text-lg font-serif font-bold
+      tracking-[0.16em]
+      text-gray-900 leading-none
+    "
+            >
+              JK <span className="text-[#B68A32]">&</span> CO
+            </span>
+
+            <div className="flex items-center justify-center gap-1 mt-1">
+              <span className="h-px w-3 bg-[#B68A32]" />
+              <span
+                className="
+        text-[6px] tracking-[0.22em]
+        text-gray-500 uppercase whitespace-nowrap
+      "
+              >
+                Awards & Recognition
+              </span>
+              <span className="h-px w-3 bg-[#B68A32]" />
+            </div>
+          </div>
         </div>
       </nav>
 

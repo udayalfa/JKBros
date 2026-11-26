@@ -44,9 +44,9 @@ const ContactUs = () => {
       <div className="text-center mb-12 animate-fade-up">
         <h1 className="text-4xl sm:text-5xl mb-4">Get in Touch</h1>
         <p className="text-lg max-w-xl mx-auto text-gray-700">
-          We’d love to hear from you! Whether you have a question about our
-          jewelry, availability, pricing, or anything else — our team is ready
-          to assist.
+          We’d love to hear from you! Whether you have questions about our
+          trophies, medals, awards, customization options, pricing, or bulk
+          orders — our team is always ready to help you celebrate excellence.
         </p>
       </div>
 
